@@ -1,0 +1,120 @@
+.not-found-container {
+  height: 100vh;
+  width: 100vw;
+  background-color: #050505;
+  color: var(--gold-shimmer);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  cursor: none; /* Hide default cursor to emphasize spotlight */
+}
+
+/* The text that is hidden in the dark */
+.not-found-text {
+  text-align: center;
+  z-index: 2;
+  position: relative;
+  /* Dark text that blends into the background */
+  color: rgba(255, 255, 255, 0.03); 
+  mix-blend-mode: exclusion;
+}
+
+.not-found-text h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 8rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  letter-spacing: 5px;
+}
+
+.not-found-text p {
+  font-family: 'Lato', sans-serif;
+  font-size: 1.5rem;
+  margin-bottom: 3rem;
+  letter-spacing: 2px;
+}
+
+.home-link-404 {
+  display: inline-block;
+  padding: 15px 40px;
+  border: 1px solid var(--gold-primary);
+  color: var(--gold-shimmer);
+  text-decoration: none;
+  font-family: 'Lato', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  transition: all 0.3s ease;
+  position: relative;
+  z-index: 10;
+  cursor: pointer;
+}
+
+.home-link-404:hover {
+  background-color: var(--gold-primary);
+  color: #050505;
+}
+
+/* Spotlight Effect */
+.spotlight {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+  /* Mask everything outside the gradient circle */
+  background: radial-gradient(
+    circle 250px at var(--x) var(--y), 
+    rgba(200, 144, 42, 0.15) 0%, 
+    rgba(0, 0, 0, 0.95) 80%,
+    rgba(0, 0, 0, 1) 100%
+  );
+}
+
+/* To make the text actually glow inside the spotlight */
+.glow-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  z-index: 3;
+  /* Use a mask image matching the spotlight */
+  -webkit-mask-image: radial-gradient(
+    circle 250px at var(--x) var(--y), 
+    black 20%, 
+    transparent 80%
+  );
+  mask-image: radial-gradient(
+    circle 250px at var(--x) var(--y), 
+    black 20%, 
+    transparent 80%
+  );
+}
+
+.glow-layer h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 8rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  letter-spacing: 5px;
+  color: var(--gold-shimmer);
+  text-shadow: 0 0 20px var(--gold-primary);
+}
+
+.glow-layer p {
+  font-family: 'Lato', sans-serif;
+  font-size: 1.5rem;
+  margin-bottom: 3rem;
+  letter-spacing: 2px;
+  color: var(--cream);
+}

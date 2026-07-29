@@ -1,0 +1,227 @@
+/* ═══════════════════════════════════
+   FOOTER — Royal Maroon & Gold
+═══════════════════════════════════ */
+.footer-spacer {
+  /* This pushes the page down so we can scroll past the content */
+  width: 100%;
+  background: transparent;
+  pointer-events: none;
+}
+
+.footer {
+  background: linear-gradient(160deg, #6B1A20 0%, var(--maroon) 50%, #8B2228 100%);
+  color: var(--cream);
+  padding: 4rem 0 0;
+  margin-top: 0;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  z-index: -1;
+}
+
+/* Gold top border */
+.footer::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  background: linear-gradient(to right, transparent, var(--gold-primary), var(--gold-light), var(--gold-primary), transparent);
+}
+
+/* Decorative line below border */
+.footer::after {
+  content: '';
+  position: absolute;
+  top: 8px; left: 0; right: 0;
+  height: 1px;
+  background: linear-gradient(to right, transparent, rgba(232,184,75,0.3), transparent);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.5fr;
+  gap: 3rem;
+  margin-bottom: 3rem;
+}
+
+.footer-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--gold-light);
+  margin-bottom: 1rem;
+  letter-spacing: 1px;
+  text-shadow: 0 0 20px rgba(232,184,75,0.3);
+}
+
+.footer-desc {
+  color: rgba(251, 245, 232, 0.75);
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+  max-width: 350px;
+  font-family: 'Lato', sans-serif;
+  font-size: 0.95rem;
+}
+
+.social-links {
+  display: flex;
+  gap: 12px;
+}
+
+.social-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: rgba(232, 184, 75, 0.1);
+  color: var(--gold-pale);
+  border-radius: 50%;
+  border: 1.5px solid rgba(232, 184, 75, 0.3);
+  transition: var(--transition);
+}
+
+.social-icon:hover {
+  background: var(--gold-primary);
+  color: var(--maroon);
+  border-color: var(--gold-primary);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(200,144,42,0.4);
+}
+
+.footer-col h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+  margin-bottom: 1.5rem;
+  color: var(--gold-light);
+  position: relative;
+  padding-bottom: 12px;
+  letter-spacing: 0.5px;
+}
+
+.footer-col h3::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 40px;
+  height: 2px;
+  background: linear-gradient(to right, var(--gold-primary), var(--gold-light));
+  border-radius: 1px;
+}
+
+.links-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.links-col li {
+  margin-bottom: 12px;
+}
+
+.links-col a {
+  font-family: 'Lato', sans-serif;
+  color: rgba(251, 245, 232, 0.7);
+  text-decoration: none;
+  transition: var(--transition);
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.links-col a::before {
+  content: '›';
+  color: var(--gold-primary);
+  font-size: 1.2rem;
+  line-height: 1;
+  transition: transform 0.2s;
+}
+
+.links-col a:hover {
+  color: var(--gold-light);
+  padding-left: 4px;
+}
+
+.links-col a:hover::before {
+  transform: translateX(3px);
+}
+
+.contact-info {
+  list-style: none;
+  padding: 0;
+}
+
+.contact-info li {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 15px;
+  color: rgba(251, 245, 232, 0.75);
+  line-height: 1.55;
+  font-family: 'Lato', sans-serif;
+  font-size: 0.92rem;
+}
+
+.contact-icon {
+  color: var(--gold-light);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+/* Footer bottom bar */
+.footer-bottom {
+  text-align: center;
+  padding: 1.4rem 0;
+  border-top: 1px solid rgba(232, 184, 75, 0.2);
+  color: rgba(251, 245, 232, 0.55);
+  font-family: 'Lato', sans-serif;
+  font-size: 0.88rem;
+  letter-spacing: 0.3px;
+}
+
+.footer p {
+  font-size: 0.95rem;
+  opacity: 0.8;
+}
+
+@media (max-width: 992px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .footer-col h3::after {
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .footer-col {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .social-links {
+    justify-content: center;
+  }
+
+  .contact-info li {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 8px;
+  }
+
+  .links-col a::before {
+    display: none;
+  }
+}

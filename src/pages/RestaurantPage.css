@@ -1,0 +1,417 @@
+/* ═══════════════════════════════════
+   RESTAURANT PAGE — Royal Grand Style
+═══════════════════════════════════ */
+.restaurant-bg {
+  background:
+    linear-gradient(160deg, rgba(125, 32, 39, 0.6) 0%, rgba(92, 58, 30, 0.5) 60%, rgba(200, 144, 42, 0.3) 100%),
+    url('/images/restaurant-interior/20260724_162649.jpg') center/cover;
+}
+
+/* ── Review Summary ── */
+.review-summary {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 4rem;
+  background: linear-gradient(135deg, var(--cream), var(--gold-shimmer));
+  padding: 2rem;
+  border-radius: 8px;
+  border: 1.5px solid var(--gold-primary);
+  box-shadow: 0 5px 20px rgba(200,144,42,0.12);
+  position: relative;
+}
+
+.review-summary::before {
+  content: '';
+  position: absolute;
+  inset: 5px;
+  border: 1px solid rgba(200,144,42,0.2);
+  border-radius: 4px;
+  pointer-events: none;
+}
+
+.rating-box {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 0.5rem;
+}
+
+.rating {
+  background: linear-gradient(135deg, #24963f, #1a7a2e);
+  color: white;
+  padding: 5px 12px;
+  border-radius: 4px;
+  font-family: 'Lato', sans-serif;
+  font-weight: bold;
+  font-size: 1.2rem;
+  box-shadow: 0 2px 8px rgba(36,150,63,0.3);
+}
+
+.stars {
+  color: var(--gold-primary);
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+  text-shadow: 0 0 8px rgba(200,144,42,0.4);
+}
+
+.price-range {
+  margin-top: 10px;
+  color: var(--maroon);
+  font-family: 'Lato', sans-serif;
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+/* ── Trust Pills ── */
+.restaurant-trust-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 3rem;
+  margin-top: 0.5rem;
+}
+
+.trust-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 18px;
+  border-radius: 4px;
+  font-family: 'Lato', sans-serif;
+  font-size: 0.88rem;
+  font-weight: 700;
+  border: 1.5px solid var(--gold-primary);
+  letter-spacing: 0.3px;
+}
+
+.veg-pill {
+  background: linear-gradient(135deg, #F0FDF4, #DCFCE7);
+  color: #15803d;
+  border-color: #86efac;
+}
+
+.veg-dot-r {
+  color: #16a34a;
+}
+
+.fssai-pill {
+  background: linear-gradient(135deg, var(--cream), var(--gold-shimmer));
+  color: var(--maroon);
+}
+
+.hours-pill {
+  background: transparent;
+  padding: 0;
+  border: none;
+}
+
+/* ── Features Grid ── */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  margin-bottom: 4rem;
+}
+
+.feature-card {
+  background: linear-gradient(135deg, var(--cream), var(--gold-shimmer));
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(200,144,42,0.1);
+  border: 1.5px solid var(--gold-primary);
+  border-top: 4px solid var(--maroon);
+  position: relative;
+}
+
+.feature-card::before {
+  content: '';
+  position: absolute;
+  inset: 6px;
+  border: 1px solid rgba(200,144,42,0.15);
+  border-radius: 4px;
+  pointer-events: none;
+}
+
+.feature-card h3 {
+  font-family: 'Playfair Display', serif;
+  color: var(--maroon);
+  margin-bottom: 1.5rem;
+  font-size: 1.3rem;
+  letter-spacing: 0.3px;
+}
+
+.feature-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.feature-card ul li {
+  font-family: 'Lato', sans-serif;
+  margin-bottom: 10px;
+  padding-left: 26px;
+  position: relative;
+  color: var(--warm-mid);
+}
+
+.feature-card ul li::before {
+  content: "✦";
+  color: var(--gold-primary);
+  position: absolute;
+  left: 0;
+  font-size: 0.8rem;
+  top: 3px;
+}
+
+/* ── Tags ── */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tag {
+  background: linear-gradient(135deg, var(--cream), var(--gold-shimmer));
+  color: var(--warm-brown);
+  padding: 8px 16px;
+  border-radius: 4px;
+  border: 1px solid var(--gold-primary);
+  font-family: 'Lato', sans-serif;
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.tag:hover {
+  background: linear-gradient(135deg, var(--gold-primary), #A3721F);
+  color: var(--cream);
+  border-color: var(--gold-primary);
+  box-shadow: 0 4px 12px rgba(200,144,42,0.3);
+}
+
+/* ── Order Online Banner ── */
+.order-online-banner {
+  background: linear-gradient(135deg, var(--maroon) 0%, #9B2A32 50%, #7D2027 100%);
+  border-radius: 8px;
+  padding: 3rem;
+  text-align: center;
+  color: var(--cream);
+  margin-bottom: 5rem;
+  box-shadow: 0 10px 35px rgba(125,32,39,0.25);
+  border: 2px solid rgba(232,184,75,0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+.order-online-banner::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(to right, transparent, var(--gold-primary), var(--gold-light), var(--gold-primary), transparent);
+}
+
+.order-online-banner::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(to right, transparent, var(--gold-primary), var(--gold-light), var(--gold-primary), transparent);
+}
+
+.order-content h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: var(--gold-light);
+  letter-spacing: 0.5px;
+}
+
+.order-content p {
+  font-family: 'Lato', sans-serif;
+  font-size: 1.05rem;
+  margin-bottom: 2rem;
+  color: rgba(251,245,232,0.85);
+}
+
+.order-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.order-btn {
+  padding: 12px 30px;
+  border-radius: 6px;
+  font-family: 'Lato', sans-serif;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  color: white;
+  letter-spacing: 0.5px;
+}
+
+.order-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+.swiggy-btn {
+  background: linear-gradient(135deg, #fc8019, #e06010);
+  color: white;
+}
+
+.zomato-btn {
+  background: linear-gradient(135deg, #e23744, #c52030);
+  color: white;
+}
+
+.whatsapp-btn {
+  background: linear-gradient(135deg, #25D366, #128C4E);
+  color: white;
+}
+
+/* ── Menu Tabs ── */
+.menu-tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 3rem;
+}
+
+.menu-tab-btn {
+  background: linear-gradient(135deg, var(--cream), var(--gold-shimmer));
+  color: var(--warm-brown);
+  border: 1.5px solid var(--gold-primary);
+  padding: 10px 28px;
+  border-radius: 4px;
+  font-family: 'Lato', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  letter-spacing: 0.5px;
+}
+
+.menu-tab-btn:hover {
+  background: var(--gold-pale);
+  box-shadow: 0 4px 12px rgba(200,144,42,0.2);
+}
+
+.menu-tab-btn.active {
+  background: linear-gradient(135deg, var(--maroon), var(--maroon-light));
+  color: var(--cream);
+  border-color: var(--maroon);
+  box-shadow: 0 6px 18px rgba(125,32,39,0.3);
+}
+
+/* ── Menu Content ── */
+.menu-content-wrapper {
+  position: relative;
+  min-height: 500px;
+}
+
+.cuisine-section {
+  margin-bottom: 0;
+  background: linear-gradient(135deg, var(--cream), var(--gold-shimmer));
+  padding: 2.5rem;
+  border-radius: 8px;
+  border: 1.5px solid var(--gold-primary);
+  box-shadow: 0 5px 20px rgba(200,144,42,0.1);
+  position: relative;
+}
+
+.cuisine-section::before {
+  content: '';
+  position: absolute;
+  inset: 6px;
+  border: 1px solid rgba(200,144,42,0.2);
+  border-radius: 4px;
+  pointer-events: none;
+}
+
+.cuisine-title {
+  font-family: 'Playfair Display', serif;
+  color: var(--maroon);
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  text-align: center;
+  position: relative;
+  display: inline-block;
+  left: 50%;
+  transform: translateX(-50%);
+  letter-spacing: 0.5px;
+}
+
+.cuisine-title::after {
+  content: '';
+  position: absolute;
+  width: 60%;
+  height: 2px;
+  background: linear-gradient(to right, transparent, var(--gold-primary), transparent);
+  bottom: -10px;
+  left: 20%;
+  border-radius: 1px;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.menu-category h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.15rem;
+  color: var(--maroon);
+  margin-bottom: 1.5rem;
+  border-bottom: 1.5px solid var(--gold-primary);
+  padding-bottom: 10px;
+  letter-spacing: 0.3px;
+}
+
+.menu-items {
+  list-style: none;
+  padding: 0;
+}
+
+.menu-items li {
+  font-family: 'Lato', sans-serif;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  color: var(--warm-mid);
+  font-weight: 500;
+  border-bottom: 1px dashed rgba(200,144,42,0.2);
+  padding-bottom: 8px;
+}
+
+.price {
+  color: var(--gold-primary);
+  font-weight: 700;
+}
+
+@media (max-width: 768px) {
+  .order-buttons {
+    flex-direction: column;
+  }
+  .order-btn {
+    width: 100%;
+    text-align: center;
+  }
+  .menu-tab-btn {
+    padding: 9px 18px;
+    font-size: 0.95rem;
+  }
+  .cuisine-section {
+    padding: 1.5rem;
+  }
+  .features-grid {
+    gap: 20px;
+  }
+}

@@ -1,0 +1,75 @@
+/* ═══════════════════════════════════
+   EVENT TYPES — Royal Gold Cards
+═══════════════════════════════════ */
+.event-types-section {
+  background: linear-gradient(to bottom, var(--cream-dark), var(--cream));
+  padding: 0 0 2rem;
+}
+
+.events-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.8rem;
+}
+
+.event-card {
+  background: linear-gradient(135deg, var(--cream), var(--gold-shimmer));
+  border-radius: 8px;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  border: 1.5px solid var(--gold-primary);
+  border-top: 4px solid var(--maroon);
+  box-shadow: 0 4px 16px rgba(200,144,42,0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: default;
+  position: relative;
+}
+
+.event-card::before {
+  content: '';
+  position: absolute;
+  inset: 6px;
+  border: 1px solid rgba(200,144,42,0.2);
+  border-radius: 4px;
+  pointer-events: none;
+}
+
+.event-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(200,144,42,0.2);
+  border-color: var(--gold-primary);
+}
+
+.event-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  line-height: 1;
+}
+
+.event-card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--maroon);
+  margin-bottom: 0.8rem;
+  letter-spacing: 0.3px;
+}
+
+.event-card p {
+  font-family: 'Lato', sans-serif;
+  font-size: 0.92rem;
+  color: var(--warm-mid);
+  line-height: 1.65;
+}
+
+@media (max-width: 900px) {
+  .events-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 580px) {
+  .events-grid {
+    grid-template-columns: 1fr;
+  }
+}

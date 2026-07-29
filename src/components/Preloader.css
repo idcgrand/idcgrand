@@ -1,0 +1,64 @@
+.preloader-container {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: var(--cream);
+  z-index: 99999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.preloader-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.preloader-logo-wrapper {
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.preloader-logo {
+  max-width: 250px;
+  height: auto;
+  object-fit: contain;
+}
+
+.preloader-text-wrapper {
+  overflow: hidden;
+  display: flex;
+}
+
+.preloader-char {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: var(--gold-primary);
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+}
+
+.preloader-line {
+  height: 2px;
+  width: 100px;
+  background: linear-gradient(to right, transparent, var(--gold-primary), transparent);
+  transform-origin: center;
+}
+
+@media (max-width: 768px) {
+  .preloader-logo {
+    max-width: 180px;
+  }
+  .preloader-char {
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+  }
+}

@@ -1,0 +1,271 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Lato:wght@300;400;700&family=Outfit:wght@300;400;600;800&display=swap');
+
+:root {
+  /* ── Royal Color Palette ── */
+  --gold-primary:   #C8902A;
+  --gold-light:     #E8B84B;
+  --gold-pale:      #F5E6C0;
+  --gold-shimmer:   #FAF0D0;
+  --cream:          #FBF5E8;
+  --cream-dark:     #F0E4C8;
+  --cream-border:   #DEC99A;
+  --maroon:         #7D2027;
+  --maroon-light:   #9B2A32;
+  --maroon-pale:    #F5E8E8;
+  --warm-brown:     #5C3A1E;
+  --warm-mid:       #7A5230;
+  --warm-light:     #A67C52;
+
+  /* ── Legacy aliases (kept for component compat) ── */
+  --primary-color:  var(--gold-primary);
+  --primary-dark:   #A3721F;
+  --secondary-color: var(--maroon);
+  --bg-color:       var(--cream);
+  --text-color:     var(--warm-brown);
+  --white:          #ffffff;
+  --transition:     all 0.3s ease;
+}
+
+/* ── Dark Theme Overrides ── */
+.dark-theme {
+  --cream:          #121212;
+  --cream-dark:     #1E1E1E;
+  --cream-border:   #333333;
+  --maroon:         #D4AF37; /* Swapping maroon for gold in dark mode for contrast */
+  --maroon-light:   #E8B84B;
+  --maroon-pale:    #242424;
+  --warm-brown:     #FBF5E8; /* Light cream text */
+  --warm-mid:       #DCDCDC;
+  --warm-light:     #A0A0A0;
+  
+  --bg-color:       var(--cream);
+  --text-color:     var(--warm-brown);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0d0906; /* Match footer color */
+  color: var(--maroon);
+  font-family: 'Lato', sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Ensure the main content wrapper has the cream background and covers the fixed footer */
+main, .main-content-wrapper {
+  background-color: var(--cream);
+  position: relative;
+  z-index: 1; /* Stay above the footer */
+}
+
+
+
+h1, h2, h3, h4 {
+  font-family: 'Playfair Display', serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+/* ═══════════════════════════════
+   Global Decorative Divider
+═══════════════════════════════ */
+.royal-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 1rem 0;
+}
+
+.royal-divider::before,
+.royal-divider::after {
+  content: '';
+  flex: 1;
+  height: 1.5px;
+  background: linear-gradient(to right, transparent, var(--gold-primary), transparent);
+}
+
+.royal-divider span {
+  color: var(--gold-primary);
+  font-size: 1rem;
+  line-height: 1;
+}
+
+/* ═══════════════════════════════
+   Global Buttons
+═══════════════════════════════ */
+.btn {
+  padding: 12px 32px;
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 1rem;
+  font-family: 'Lato', sans-serif;
+  letter-spacing: 0.8px;
+  transition: var(--transition);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(255,255,255,0.1);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.btn:hover::before {
+  opacity: 1;
+}
+
+.primary-btn {
+  background: linear-gradient(135deg, var(--gold-primary) 0%, #A3721F 100%);
+  color: var(--cream);
+  box-shadow: 0 4px 18px rgba(200, 144, 42, 0.45);
+  border: 1.5px solid var(--gold-light);
+}
+
+.primary-btn:hover {
+  background: linear-gradient(135deg, var(--gold-light) 0%, var(--gold-primary) 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(200, 144, 42, 0.6);
+}
+
+.secondary-btn {
+  background: transparent;
+  border: 2px solid rgba(255,255,255,0.85);
+  color: var(--white);
+}
+
+.secondary-btn:hover {
+  background: rgba(255,255,255,0.15);
+  border-color: var(--white);
+  transform: translateY(-2px);
+}
+
+/* ═══════════════════════════════
+   Layout
+═══════════════════════════════ */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 4rem 20px;
+}
+
+/* ═══════════════════════════════
+   Section Title — Royal Style
+═══════════════════════════════ */
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: var(--maroon);
+  text-align: center;
+  margin-bottom: 0.6rem;
+  letter-spacing: 0.5px;
+}
+
+.section-title-ornament {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 3rem;
+  color: var(--gold-primary);
+  font-size: 1.1rem;
+}
+
+.section-title-ornament::before,
+.section-title-ornament::after {
+  content: '';
+  width: 60px;
+  height: 1.5px;
+  background: linear-gradient(to right, transparent, var(--gold-primary));
+}
+
+.section-title-ornament::after {
+  background: linear-gradient(to left, transparent, var(--gold-primary));
+}
+
+/* Fallback for bare .section-title::after */
+.section-title::after {
+  content: '';
+  display: block;
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(to right, var(--gold-primary), var(--gold-light));
+  margin: 10px auto 8px;
+  border-radius: 2px;
+}
+
+/* ═══════════════════════════════
+   Page Header
+═══════════════════════════════ */
+.page-header {
+  height: 50vh;
+  min-height: 350px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--cream);
+  padding: 120px 20px 0;
+  position: relative;
+  background-size: cover;
+  background-position: center;
+}
+
+.header-content {
+  position: relative;
+  z-index: 1;
+}
+
+.header-content h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  text-shadow: 0 4px 15px rgba(0,0,0,0.35);
+  color: var(--gold-shimmer);
+}
+
+.header-content p {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.35);
+  color: var(--cream);
+}
+
+@media (max-width: 768px) {
+  .page-header {
+    padding-top: 100px;
+  }
+  .header-content h1 {
+    font-size: 2.2rem;
+  }
+  .section-title {
+    font-size: 2rem;
+  }
+}
