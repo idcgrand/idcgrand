@@ -6,20 +6,20 @@ const Preloader = () => {
     <motion.div 
       className="preloader-wrapper"
       initial={{ opacity: 1 }}
-      exit={{ opacity: 0, transition: { duration: 1.4, delay: 0.4 } }}
+      exit={{ opacity: 0, transition: { duration: 1.4, delay: 0.8 } }}
     >
       <motion.div 
         className="preloader-curtain curtain-left"
-        exit={{ scaleX: 0, transition: { duration: 1.8, ease: [0.45, 0, 0.55, 1] } }}
+        exit={{ scaleX: 0, transition: { duration: 1.8, ease: [0.45, 0, 0.55, 1], delay: 0.4 } }}
       />
       <motion.div 
         className="preloader-curtain curtain-right"
-        exit={{ scaleX: 0, transition: { duration: 1.8, ease: [0.45, 0, 0.55, 1] } }}
+        exit={{ scaleX: 0, transition: { duration: 1.8, ease: [0.45, 0, 0.55, 1], delay: 0.4 } }}
       />
       
       <motion.div 
         className="preloader-content"
-        exit={{ opacity: 0, scale: 1.1, filter: "blur(10px)", transition: { duration: 0.6, ease: "easeInOut" } }}
+        exit={{ opacity: 0, scale: 1.1, filter: "blur(10px)", transition: { duration: 0.5, ease: "easeInOut" } }}
       >
         <motion.div 
           className="preloader-logo-wrapper"
