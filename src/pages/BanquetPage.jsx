@@ -163,7 +163,7 @@ const BanquetPage = () => {
             <p className="session-note" style={{ fontSize: '1.2rem', textTransform: 'uppercase', marginTop: '2rem', padding: '1rem', border: '2px dashed var(--primary)', borderRadius: '10px' }}>⭐ <strong>IF THE NUMBER OF PAX IS MORE THAN HUNDRED, HALL WILL BE FREE.</strong></p>
           </motion.div>
 
-          {/* ---- Catering Packages ---- */}
+          {/* ---- Banquet Packages ---- */}
           <motion.div
             className="packages-section"
             initial={{ opacity: 0 }}
@@ -171,7 +171,7 @@ const BanquetPage = () => {
             viewport={{ once: true }}
             transition={{ duration: 0.5 }}
           >
-            <h2 className="section-title">Catering Packages</h2>
+            <h2 className="section-title">Banquet Packages</h2>
             <p className="packages-subtitle">Freshly Prepared · Hygienically Served · Perfect for Every Celebration</p>
 
             {/* Package Toggle */}
@@ -218,7 +218,7 @@ const BanquetPage = () => {
 
             <div className="package-cta" style={{ marginTop: '2rem' }}>
               <a
-                href="https://wa.me/918861586335?text=Hello%20IDC%20Grand,%20I%20would%20like%20to%20enquire%20about%20the%20Banquet%20catering%20packages."
+                href="https://wa.me/918861586335?text=Hello%20IDC%20Grand,%20I%20would%20like%20to%20enquire%20about%20the%20Banquet%20packages."
                 target="_blank"
                 rel="noreferrer"
                 className="btn primary-btn"
