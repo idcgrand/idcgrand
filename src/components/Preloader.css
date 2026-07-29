@@ -6,7 +6,8 @@
   align-items: center;
   justify-content: center;
   overflow: hidden;
-  background-color: var(--cream);
+  background-color: transparent;
+  backdrop-filter: blur(8px);
 }
 
 .curtain {

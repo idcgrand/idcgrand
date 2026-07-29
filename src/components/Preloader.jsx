@@ -6,7 +6,7 @@ const Preloader = () => {
     <motion.div 
       className="preloader-wrapper"
       initial={{ opacity: 1 }}
-      exit={{ opacity: 0, transition: { duration: 0.1, delay: 1.2 } }}
+      exit={{ opacity: 0, transition: { duration: 1.4, delay: 0.4 } }}
     >
       <motion.div 
         className="curtain curtain-left"
