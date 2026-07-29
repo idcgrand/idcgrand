@@ -68,6 +68,7 @@ const Footer = () => {
         
         <div className="footer-bottom">
           <p>&copy; {new Date().getFullYear()} IDC Grand Restaurant & Banquet Hall. All rights reserved.</p>
+          <p style={{ marginTop: '8px', fontSize: '0.8rem' }}>Crafted by Prajwal | Phone: <a href="tel:7411767592" style={{ color: 'inherit', textDecoration: 'none' }}>7411767592</a></p>
         </div>
       </div>
       </footer>

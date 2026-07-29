@@ -193,6 +193,16 @@
 }
 
 @media (max-width: 768px) {
+  .footer {
+    position: relative;
+    z-index: 1;
+    padding-top: 3rem;
+  }
+  
+  .footer-spacer {
+    display: none;
+  }
+
   .footer-grid {
     grid-template-columns: 1fr;
     gap: 2.5rem;

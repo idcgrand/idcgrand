@@ -192,6 +192,7 @@
   opacity: 0;
   transition: opacity 0.35s ease;
   backdrop-filter: blur(3px);
+  pointer-events: none;
 }
 
 @media (max-width: 768px) {
@@ -207,6 +208,7 @@
 
   .nav-backdrop.active {
     opacity: 1;
+    pointer-events: auto;
   }
 
   .nav-links {
