@@ -9,11 +9,11 @@ const Preloader = () => {
       exit={{ opacity: 0, transition: { duration: 1.4, delay: 0.4 } }}
     >
       <motion.div 
-        className="curtain curtain-left"
+        className="preloader-curtain curtain-left"
         exit={{ scaleX: 0, transition: { duration: 1.8, ease: [0.45, 0, 0.55, 1] } }}
       />
       <motion.div 
-        className="curtain curtain-right"
+        className="preloader-curtain curtain-right"
         exit={{ scaleX: 0, transition: { duration: 1.8, ease: [0.45, 0, 0.55, 1] } }}
       />
       
