@@ -1,14 +1,6 @@
-.preloader-container {
+.preloader-wrapper {
   position: fixed;
   inset: 0;
-  width: 100vw;
-  height: 100vh;
-  /* Premium image background with dark maroon overlay */
-  background-image: 
-    linear-gradient(rgba(42, 8, 12, 0.85), rgba(26, 26, 26, 0.9)),
-    url('/images/restaurant-interior/20260724_162649.jpg');
-  background-size: cover;
-  background-position: center;
   z-index: 99999;
   display: flex;
   align-items: center;
@@ -16,8 +8,34 @@
   overflow: hidden;
 }
 
+.curtain {
+  position: absolute;
+  top: 0;
+  height: 100vh;
+  width: 50.5vw; /* Slightly over 50 to prevent center gap */
+  background-image: 
+    linear-gradient(rgba(107, 26, 32, 0.96), rgba(74, 21, 27, 0.98)),
+    url('/images/restaurant-interior/20260724_162649.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  z-index: -1;
+  /* Add silky texture shadows */
+  box-shadow: inset 0 0 80px rgba(0,0,0,0.7);
+}
+
+.curtain-left {
+  left: 0;
+  border-right: 2px solid rgba(232, 184, 75, 0.4);
+}
+
+.curtain-right {
+  right: 0;
+  border-left: 2px solid rgba(232, 184, 75, 0.4);
+}
+
 /* Background glowing orb behind the logo */
-.preloader-container::before {
+.preloader-wrapper::before {
   content: '';
   position: absolute;
   top: 50%;
